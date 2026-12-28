@@ -1,3 +1,5 @@
+# Code and sample data for “Modification of temperature–morbidity associations by social determinants of health.”
+
 This GitHub repository contains sample code and data for the paper entitled “Modification of temperature–morbidity associations by social determinants of health,” published in PNAS. The example is limited to Arizona (AZ) and includes patients with a Z code in the POVERTY category and their matched patients.
 
 Data use restrictions prevent us from sharing the original health records. For this example, we randomly shuffled the case indicator across dates within each case-crossover stratum (ID). Each stratum retains one case date (case_shuffle = 1) and three or four control dates (case_shuffle = 0).
